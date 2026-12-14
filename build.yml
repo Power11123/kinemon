@@ -1,5 +1,4 @@
-# Chunk Loss: one-file build. Builds BOTH the Forge mod and the Paper plugin for Minecraft 1.21.1.
-# Save this as .github/workflows/build.yml in a GitHub repo, then open the Actions tab.
+
 name: Build Chunk Loss jars
 
 on:
